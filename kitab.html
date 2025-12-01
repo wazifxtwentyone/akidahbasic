@@ -1,0 +1,508 @@
+<!doctype html>
+<html lang="ms">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Konsep Al-Kitab, Suhuf & Wahyu</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Scheherazade+New:wght@700&display=swap');
+
+:root {
+  --primary:#0ea5e9;   /* biru terang */
+  --dark:#0f172a;      /* hitam kebiruan */
+  --accent:#3b82f6;
+  --bg:#020617;
+  --text:#f1f5f9;
+  --card-bg:rgba(255,255,255,0.05);
+  --radius:16px;
+  --transition: all 0.4s ease;
+}
+
+body {
+  margin:0;
+  font-family:'Inter',sans-serif;
+  background:linear-gradient(180deg,#0f172a 0%,#000 100%);
+  color:var(--text);
+  min-height:100vh;
+  padding:20px;
+  overflow-x:hidden;
+}
+
+header {
+  text-align:center;
+  padding:40px 20px 20px;
+  position:relative;
+}
+
+header h1 {
+  font-size:40px;
+  color:var(--primary);
+  font-weight:700;
+  letter-spacing:1px;
+  text-shadow:0 0 20px rgba(59,130,246,0.6);
+}
+
+header p {
+  color:#cbd5e1;
+  font-size:16px;
+}
+
+/* BUTTON BACK */
+.back-btn {
+  display:inline-block;
+  margin:20px;
+  padding:8px 18px;
+  background:rgba(14,165,233,0.08);
+  border:1px solid var(--primary);
+  border-radius:12px;
+  text-decoration:none;
+  color:var(--primary);
+  font-weight:600;
+  transition:0.3s ease;
+}
+.back-btn:hover{
+  background:var(--primary);
+  color:#0f172a;
+  box-shadow:0 0 12px rgba(14,165,233,0.6);
+  transform:translateY(-3px);
+}
+
+/* accordion */
+.container {
+  max-width:900px;
+  margin:50px auto;
+}
+
+.accordion {
+  background:var(--card-bg);
+  border:1px solid rgba(59,130,246,0.3);
+  border-radius:var(--radius);
+  margin-bottom:20px;
+  overflow:hidden;
+  box-shadow:0 8px 30px rgba(14,165,233,0.1);
+  backdrop-filter:blur(8px);
+}
+
+.accordion-header {
+  cursor:pointer;
+  padding:20px 24px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  transition:var(--transition);
+  position:relative;
+}
+
+.accordion-header:hover {
+  background:rgba(14,165,233,0.08);
+}
+
+.accordion-header h2 {
+  font-size:20px;
+  margin:0;
+  color:var(--primary);
+  text-shadow:0 0 10px rgba(14,165,233,0.5);
+}
+
+.accordion-header span {
+  font-size:22px;
+  color:var(--accent);
+  transition:transform 0.4s ease;
+}
+
+.accordion-content {
+  max-height:0;
+  overflow:hidden;
+  transition:max-height 0.6s ease, opacity 0.6s ease;
+  opacity:0;
+  padding:0 24px;
+}
+
+.accordion.active .accordion-content {
+  max-height:1200px;
+  opacity:1;
+  padding:20px 24px 30px;
+}
+
+.accordion.active .accordion-header span {
+  transform:rotate(45deg);
+}
+
+p,li {
+  color:#e2e8f0;
+  line-height:1.7;
+  font-size:15px;
+}
+
+ul {padding-left:20px;}
+
+strong {color:#93c5fd;}
+
+.quranic {
+  font-family:'Scheherazade New',serif;
+  font-size:22px;
+  text-align:right;
+  color:#e0f2fe;
+  text-shadow:0 0 15px rgba(14,165,233,0.5);
+  margin-top:16px;
+}
+
+footer {
+  text-align:center;
+  margin-top:40px;
+  color:#94a3b8;
+  font-size:14px;
+  border-top:1px solid rgba(255,255,255,0.1);
+  padding-top:12px;
+}
+
+/* butang hover effect */
+.accordion-header::after {
+  content:"";
+  position:absolute;
+  inset:0;
+  opacity:0;
+  background:linear-gradient(90deg,rgba(59,130,246,0.15),transparent 80%);
+  transition:opacity 0.3s;
+}
+
+.accordion-header:hover::after {
+  opacity:1;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>Konsep Al-Kitab, Suhuf & Wahyu</h1>
+  <p></p>
+</header>
+
+<!-- BUTTON BACK -->
+<a href="asas_akidah.html" class="back-btn">← Kembali</a>
+
+<div class="container">
+
+  <!-- 1 -->
+  <div class="accordion">
+    <div class="accordion-header">
+      <h2>Pendahuluan</h2><span>＋</span>
+    </div>
+    <div class="accordion-content">
+      <p>Dalam konteks agama Islam, istilah <strong>al-Kitab</strong> merujuk kepada kitab-kitab suci yang diturunkan oleh Allah sebagai petunjuk kepada umat manusia.</p>
+      <p>Beriman kepada <strong>al-Kitab</strong> adalah salah satu daripada rukun iman yang wajib diyakini oleh setiap Muslim.
+
+Wazif, [14/11/2025 8:45 PM]
+Konsep beriman dengan <strong>al-Kitab</strong> mencakupi kitab-kitab Allah yang terdahulu, termasuklah Taurat yang diturunkan kepada Nabi Musa, Zabur kepada Nabi Daud, Injil kepada Nabi Isa, dan yang terakhir adalah Al-Qur'an yang diturunkan kepada Nabi Muhammad SAW sebagai penyempurna dan pelengkap wahyu-wahyu sebelumnya. Setiap kitab ini membawa petunjuk dan syariat khusus kepada umat di zaman mereka masing-masing.</p>
+      <p>Kepercayaan kepada <strong>al-Kitab</strong> bukan sekadar mempercayai kewujudan kitab-kitab tersebut, tetapi juga menerima bahwa kitab-kitab ini mengandungi wahyu dan petunjuk Allah untuk manusia. Al-Quran, sebagai kitab terakhir, adalah kitab yang memansuhkan syariat terdahulu dan menjadi rujukan utama bagi umat Islam hingga hari kiamat.</p>
+    </div>
+  </div>
+
+  <!-- 2 -->
+  <div class="accordion">
+    <div class="accordion-header">
+      <h2>Konsep Al-Kitab</h2><span>＋</span>
+    </div>
+    <div class="accordion-content">
+      <p>Beriman dengan al-Kitab adalah membawa maksud kepercayaan dan keyakinan terhadap seluruh kandungan al-Kitab yang bersifat ketuhanan (al-Ilahiyyah) iaitu Allah SWT telah menurunkan wahyu kepada para Nabi dan Rasul pilihan-Nya. Dan al-Kitab itu merupakan kalam-Nya yang terkumpul seperti mana yang telah diwahyukan dengan mengandungi hukum-hakam, ajaran, nasihat, wa'd dan wa'id (harijanji dan ancaman) serta perkhabaran yang mengembirakan dan ancaman.</p>
+      
+      <p><strong>Konseptual al-Kitab:</strong></p>
+      <ul>
+        <li><strong>Bahasa</strong> - Wahyu dalam bahasa tertentu</li>
+        <li><strong>Tulisan</strong> - Ditulis dan dibukukan</li>
+        <li><strong>Terkumpul</strong> - Wahyu yang dikumpulkan</li>
+        <li><strong>Kitab Suci</strong> - Status sebagai kitab suci</li>
+        <li><strong>Wahyu Ilahi</strong> - Sumber daripada Allah</li>
+        <li><strong>al-Kitab</strong> - Kitab yang lengkap</li>
+        <li><strong>Suhuf</strong> - Lembaran-lembaran wahyu</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- 3 -->
+  <div class="accordion">
+    <div class="accordion-header">
+      <h2>Konsep Al-Suhuf dan Al-Kitab</h2><span>＋</span>
+    </div>
+    <div class="accordion-content">
+      <p>Risalah kerasulan merupakan wahyu atau teks suci daripada Allah SWT kepada para rasul-Nya. Terdapat dalil menunjukkan bahwa setiap rasul memiliki al-Kitab, namun kita tidak mengetahui keseluruhan al-Kitab. Kita hanya mengetahui sebagaimana yang Allah SWT beritahukan.</p>
+      
+      <div style="background:rgba(14,165,233,0.08); border-left:4px solid var(--primary); padding:15px 20px; margin:20px 0; border-radius:0 8px 8px 0;">
+        <p><strong>Terjemahan:</strong> "Sesungguhnya para ambiya' itu berjumlah 124,000 orang, dan kitab yang diturunkan berjumlah 104 buah."</p>
+        <p class="quranic">الإمام الشوكاني، الفتح الرباني: 1/484</p>
+      </div>
+
+      <p><strong>Al-Suhuf:</strong></p>
+      <ul>
+        <li><strong>Kuantiti:</strong> Sebanyak bilangan Rasul (104 buah)</li>
+        <li><strong>Bentuk:</strong> Lembaran-lembaran wahyu</li>
+        <li><strong>Contoh:</strong>
+          <ul>
+            <li>10 Suhuf Ibrahim AS</li>
+            <li>10 Suhuf Musa AS</li>
+            <li>30 Suhuf Idris AS</li>
+            <li>50 Suhuf Syith AS</li>
+          </ul>
+        </li>
+      </ul>
+
+      <p><strong>Al-Kitab:</strong></p>
+      <ul>
+        <li><strong>Kitab-kitab utama:</strong>
+          <ul>
+            <li>Taurat: Nabi Musa AS</li>
+            <li>Zabur: Nabi Daud AS</li>
+            <li>Injil: Nabi Isa AS</li>
+            <li>Al-Quran: Nabi Muhammad SAW</li>
+          </ul>
+        </li>
+        <li><strong>Sifat:</strong> Lengkap dan terpelihara</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- 4 -->
+  <div class="accordion">
+    <div class="accordion-header">
+      <h2>Kitab-Kitab Allah</h2><span>＋</span>
+    </div>
+    <div class="accordion-content">
+      <h3>1. Risalah al-Suhuf</h3>
+      <p>Suhuf adalah lembaran-lembaran wahyu yang diturunkan kepada beberapa nabi seperti Nabi Ibrahim AS dan Nabi Musa AS sebelum turunnya kitab-kitab lengkap.
+
+Wazif, [14/11/2025 8:45 PM]
+Suhuf mengandungi nasihat-nasihat, peringatan, dan ajaran tauhid. Suhuf Ibrahim AS, misalnya, menekankan aspek moral dan kebesaran Allah. Perkataan Suhuf disebutkan sebanyak lapan kali di dalam al-Quran (Muhammad Azizan Sabjan, 2009, 15-16).</p>
+      
+      <div style="background:rgba(14,165,233,0.08); border-left:4px solid var(--primary); padding:15px 20px; margin:20px 0; border-radius:0 8px 8px 0;">
+        <p><strong>Terjemahan:</strong> "Ataukah tidak diberitakan kepadanya apa yang ada dalam lembaran-lembaran Musa dan Ibrahim yang telah menyempurnakan janji?"</p>
+        <p class="quranic">سورة النجم: 53: 36-37</p>
+      </div>
+
+      <h3>2. Kitab Taurat (Torah)</h3>
+      <p>Kitab Taurat diturunkan kepada Nabi Musa AS dan merupakan kitab suci bagi kaum Bani Israel. Taurat mengandungi hukum-hukum syariat, petunjuk akhlak, dan prinsip-prinsip kehidupan bagi umat Bani Israel. Ia juga berfungsi untuk membimbing mereka dalam hal-hal agama dan sosial. Taurat menyampaikan ajaran tentang keesaan Allah, perintah dan larangan, serta tatacara ibadah.</p>
+      
+      <div style="background:rgba(14,165,233,0.08); border-left:4px solid var(--primary); padding:15px 20px; margin:20px 0; border-radius:0 8px 8px 0;">
+        <p><strong>Terjemahan:</strong> "Sesungguhnya Kami telah menurunkan Taurat di dalamnya (ada) petunjuk dan cahaya."</p>
+        <p class="quranic">سورة المائدة: 5: 44</p>
+      </div>
+      
+      <p>Kitab Taurat merangkumi lima surah atau kitab yang awal di dalam Perjanjian Lama (Old Testament) yaitu kitab Kejadian (Genesis), Keluaran (Exodus), Imamat (Leviticus), Bilangan (Numbers), dan Ulangan (Deuteronomy). Perjanjian Lama adalah merujuk kepada segala kitab yang diturunkan sebelum Nabi Isa AS menurut mereka, dan Perjanjian Lama juga boleh dikatakan seperti syariat yang lama. Manakala Perjanjian Baru adalah Syariat yang baru yang disyariatkan bermula selepas kedatangan Nabi Isa AS. Di dalam kitab Taurat ada menyebut mengenai Nabi yang akan membawa risalah terakhir.</p>
+
+      <h3>3. Kitab Zabur (Psalms)</h3>
+      <p>Kitab Zabur diturunkan kepada Nabi Daud AS. Zabur terdiri daripada zikir, puji-pujian kepada Allah, nasihat, dan doa-doa. Ia berfungsi sebagai kitab yang menekankan pengagungan dan keikhlasan dalam beribadah kepada Allah. Zabur juga banyak mengandungi syair-syair yang memperingatkan manusia akan kebesaran dan rahmat Allah.</p>
+      
+      <div style="background:rgba(14,165,233,0.08); border-left:4px solid var(--primary); padding:15px 20px; margin:20px 0; border-radius:0 8px 8px 0;">
+        <p><strong>Terjemahan:</strong> "Dan Kami berikan kepada Daud kitab Zabur."</p>
+        <p class="quranic">سورة الإسراء: 17: 55</p>
+      </div>
+      
+      <p>Zabur pula merupakan himpunan nyanyian dan boleh dikatakan sebagai syair-syair atau doa dan puji-pujian kepada Tuhan iaitu merujuk kepada kitab Mazmur (Psalm). Selain itu, kitab ini juga meramalkan kedatangan Messiah (penyelamat) akhir zaman, walaubagaimanapun majoriti orang Nasrani menganggapnya adalah Nabi Isa AS. Peramalan ini tidak menggambarkan Nabi Isa AS kerana Baginda AS tidak pernah berperang.</p>
+
+      <h3>4. Kitab Injil (Gospel)</h3>
+      <p>Kitab Injil diturunkan kepada Nabi Isa AS. Injil membawa ajaran kasih sayang, moral, dan akhlak mulia. Ia mengandungi nasihat untuk hidup dalam kebaikan, menyebarkan cinta sesama manusia, dan mengesahkan ajaran-ajaran terdahulu yang menyuruh manusia menyembah Allah yang Esa. Injil boleh dikatakan sebagai Perjanjian Baharu (New Testament) atau Gospel berdasarkan catatan tokoh atau individu tertentu seperti Lukas (Luke), Matius (Matthew), Markus (Mark) dan sebagainya. Injil juga memberi khabar gembira tentang kedatangan Nabi Muhammad SAW.</p>
+      
+      <div style="background:rgba(14,165,233,0.08); border-left:4px solid var(--primary); padding:15px 20px; margin:20px 0; border-radius:0 8px 8px 0;">
+        <p><strong>Terjemahan:</strong> "Dan Kami iringi jejak mereka dengan Isa putra Maryam, membenarkan kitab yang sebelumnya, yaitu Taurat.
+
+Wazif, [14/11/2025 8:45 PM]
+Dan Kami telah memberikan kepadanya Injil yang di dalamnya (terdapat) petunjuk dan cahaya."</p>
+        <p class="quranic">سورة المائدة: 5: 46</p>
+      </div>
+
+      <h3>5. Kitab al-Quran</h3>
+      <p>Dalam konteks yang lebih spesifik, <strong>al-Kitab</strong> juga merujuk kepada al-Quran, iaitu kitab terakhir yang diturunkan kepada Nabi Muhammad SAW sebagai panduan akhir bagi umat manusia hingga hari kiamat serta penyempurna bagi semua kitab terdahulu. Al-Quran adalah kitab yang paling lengkap, merangkumi petunjuk untuk seluruh aspek kehidupan manusia, termasuk akidah, ibadah, akhlak, ekonomi, sosial, dan undang-undang.</p>
+      
+      <p>Secara kesimpulannya, ketiga-tiga kitab sebelumnya (Taurat, Zabur, Injil) merupakan saki baki wahyu Allah SWT yang masih berbaki dengan wujudnya pengubahan dari pelbagai segi. Namun kaum Quraisy ketika itu, sering menuduh Rasulullah SAW sebagai penciplak atau peniru teks-teks samawi sebelum ini (Muhammad Muslih al-Din Mustafa al-Qujaway al-Hanafi, 1999, 266).</p>
+      
+      <p>Allah SWT juga memeliharanya daripada pengubahan dan tegahan seperti mana yang berlaku pada kitab-kitab sebelumnya:</p>
+      
+      <div style="background:rgba(14,165,233,0.08); border-left:4px solid var(--primary); padding:15px 20px; margin:20px 0; border-radius:0 8px 8px 0;">
+        <p><strong>Terjemahan:</strong> "Sesungguhnya Kami yang menurunkan al-Quran, dan sesungguhnya Kami tetap memeliharanya."</p>
+        <p class="quranic">سورة الحجر: 15: 9</p>
+      </div>
+      
+      <p>Dan al-Quran merupakan petunjuk yang tiada keraguan baginya seperti mana yang dinyatakan oleh Allah SWT:</p>
+      
+      <div style="background:rgba(14,165,233,0.08); border-left:4px solid var(--primary); padding:15px 20px; margin:20px 0; border-radius:0 8px 8px 0;">
+        <p><strong>Terjemahan:</strong> "Kitab (al-Quran) ini tidak ada keraguan padanya; petunjuk bagi mereka yang bertakwa."</p>
+        <p class="quranic">سورة البقرة: 2: 2</p>
+      </div>
+      
+      <p>Al-Quran adalah kitab penutup dan memansuhkan syariat-syariat sebelumnya (Shaykha Muthammad 'Abd al-Rahman al-Qasim, 2013, 120).</p>
+    </div>
+  </div>
+
+  <!-- 5 -->
+  <div class="accordion">
+    <div class="accordion-header">
+      <h2>Peranan Kitab-Kitab Suci</h2><span>＋</span>
+    </div>
+    <div class="accordion-content">
+      <p>Kitab-kitab suci ini berfungsi sebagai panduan, hukum, dan petunjuk untuk umat pada zaman masing-masing. Allah menurunkan kitab-kitab ini untuk menjelaskan perkara-perkara yang benar, menghapuskan amalan-amalan yang salah, dan membimbing umat ke jalan yang diredhai-Nya.</p>
+      
+      <p>Sebagai contohnya, Taurat mengandungi hukum-hukum dan syariat yang diberikan khusus kepada Bani Israel. Injil pula membawa ajaran kasih sayang dan akhlak yang mulia. Namun, kitab-kitab terdahulu ini telah mengalami perubahan dan penyelewengan oleh tangan manusia. Oleh itu, Allah menurunkan al-Quran sebagai kitab terakhir yang terpelihara.</p>
+      
+      <div style="background:rgba(14,165,233,0.08); border-left:4px solid var(--primary); padding:15px 20px; margin:20px 0; border-radius:0 8px 8px 0;">
+        <p><strong>Terjemahan:</strong> "Ia menyuruh mereka dengan perkara-perkara yang baik, dan melarang mereka daripada melakukan perkara-perkara yang keji; dan ia menghalalkan bagi mereka segala benda yang baik, dan mengharamkan kepada mereka segala benda-benda yang buruk; dan ia juga menghapuskan dari mereka beban-beban dan belenggu-belenggu yang ada pada mereka. Maka orang-orang yang beriman kepadanya, dan memuliakannya, juga menolongnya, serta mengikut nur (cahaya) yang diturunkan kepadanya (al-Quran), mereka itulah orang yang berjaya."</p>
+        <p class="quranic">سورة الأعراف: 7: 157</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- 6 -->
+  <div class="accordion">
+    <div class="accordion-header">
+      <h2>Konsep Wahyu</h2><span>＋</span>
+    </div>
+    <div class="accordion-content">
+
+Wazif, [14/11/2025 8:45 PM]
+<p>Wahyu dari sudut bahasanya adalah sesuatu pemberitahuan secara tersembunyi dan pantas yang berlaku dengan kaedah yang pelbagai (Umar Sulaiman al-Asygar, 2014; 3: 90-91). Antara bentuk-bentuk wahyu yang lain adalah seperti isyarat dan ilham. Ilham juga boleh dikategorikan sebagai salah satu bentuk wahyu dari Allah SWT yang diberikan kepada seseorang tanpa ada unsur kenabian atau kerasulan. Antara contoh adalah seperti kisah al-Hawariyun yang diberikan ilham atau wahyu dari-Nya.</p>
+      
+      <p><strong>Bentuk-bentuk Wahyu:</strong></p>
+      <ul>
+        <li><strong>Definisi</strong> - Pemberitahuan secara tersembunyi</li>
+        <li><strong>Kaedah</strong> - Pelbagai cara penurunan</li>
+        <li><strong>Ilham & Isyarat</strong> - Bentuk wahyu tanpa kenabian</li>
+        <li><strong>Bisikan Hati</strong> - Wahyu melalui hati</li>
+        <li><strong>Berbicara secara terus</strong> - Allah berbicara langsung</li>
+        <li><strong>Perantaraan Jibril</strong> - Melalui Malaikat Jibril</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- 7 -->
+  <div class="accordion">
+    <div class="accordion-header">
+      <h2>Kaedah Penurunan Wahyu</h2><span>＋</span>
+    </div>
+    <div class="accordion-content">
+      <p>Terdapat beberapa bentuk kaedah penurunan wahyu kepada seseorang nabi dan rasul, antara kaedah tersebut ialah:</p>
+      
+      <ol>
+        <li>
+          <strong>Bisikan atau penyampaian wahyu terus ke dalam hati seperti mimpi para Nabi dan Rasul.</strong>
+          <div style="background:rgba(14,165,233,0.08); border-left:4px solid var(--primary); padding:15px 20px; margin:20px 0; border-radius:0 8px 8px 0;">
+            <p><strong>Terjemahan:</strong> "Maka ketika anaknya itu sampai (ke peringkat umur yang membolehkan dia) berusaha bersama-sama dengannya, Nabi Ibrahim berkata: Wahai anak kesayanganku! Sesungguhnya aku melihat dalam mimpi bahawa aku akan menyembelihmu..."</p>
+            <p class="quranic">سورة الصافات: 37: 102</p>
+          </div>
+        </li>
+        
+        <li>
+          <strong>Allah SWT berbicara secara langsung kepada para Rasul-Nya dengan perantaraan hijab</strong> seperti kisah Rasulullah SAW ketika Isra' dan Mi'raj dan juga kisah Adam AS.
+        </li>
+        
+        <li>
+          <strong>Melalui perantaraan Malaikat Jibril</strong> dalam bentuk rupa asalnya.
+        </li>
+        
+        <li>
+          <strong>Melalui perantaraan Malaikat Jibril</strong> dalam bentuk jelmaan manusia.
+        </li>
+        
+        <li>
+          <strong>Bunyi seperti loceng</strong> yang sangat kuat.
+        </li>
+      </ol>
+    </div>
+  </div>
+
+  <!-- 8 -->
+  <div class="accordion">
+    <div class="accordion-header">
+      <h2>Mukjizat Al-Quran</h2><span>＋</span>
+    </div>
+    <div class="accordion-content">
+      <p>Mukjizat-mukjizat ini bukan sekadar keajaiban tanpa makna. Ia mengandungi hikmah tersendiri, yang mengajar manusia tentang keyakinan terhadap kekuasaan Allah, serta kepatuhan kepada ajaran yang disampaikan melalui Nabi Muhammad SAW.</p>
+      
+      <p><strong>Jenis-jenis Mukjizat Al-Quran:</strong></p>
+      <ul>
+        <li><strong>Mukjizat Bahasa (Lughawiyy)</strong> - Keunikan bahasa dan sastera</li>
+        <li><strong>Mukjizat Syariat (Tasyri')</strong> - Hukum-hakam yang lengkap</li>
+        <li><strong>Mukjizat Ghaibiyy</strong> - Cerita ghaib dan sejarah</li>
+        <li><strong>Mukjizat Numerikal ('Adady)</strong> - Keajaiban nombor</li>
+        <li><strong>Mukjizat Ilmu</strong> - Ilmu pengetahuan moden</li>
+      </ul>
+
+      <h3>Mukjizat Bahasa (Lughawiyy)</h3>
+      <p>Al-Quran merupakan kitab yang paling unik dan indah dari sudut tatabahasa, gaya bahasa, prosa, rima, seni susunan dan aturan yang paling teratur dan bersistem. Keindahan al-Quran tidak mampu diata dan ditiru oleh manusia dan jin.</p>
+      
+      <p>Al-Quran memiliki keindahan <strong>fasahah</strong> (ketepatan dalam pemilihan kata-kata) dan <strong>balaghah</strong> (retorik) yang luar biasa.</p>
+
+      <h4>Contoh Mukjizat Bahasa:</h4>
+      
+      <p><strong>1. Majazi (Kiasan)</strong></p>
+
+Wazif, [14/11/2025 8:45 PM]
+<p>Salah satu kiasan yang dibincangkan dalam ayat al-Quran adalah pada kalimah <em>ashabi</em>, di mana Allah SWT menggunakan sedadah-dadah seluruh jari-jari mereka dimasukkan ke dalam telinga. Ini merupakan kiasan bagi ketakutan orang-orang Munafiq.</p>
+      
+      <div style="background:rgba(14,165,233,0.08); border-left:4px solid var(--primary); padding:15px 20px; margin:20px 0; border-radius:0 8px 8px 0;">
+        <p><strong>Terjemahan:</strong> "Atsu (bandingannya) seperti (orang-orang yang ditimpa) hujan lebat dari langit, bersama dengan gelap-gelita dan guruh serta kilat; mereka menyumbat jari-jarinya ke dalam telinga masing-masing dari mendengar suara petir, kerana mereka takut mati. (Masakan mereka boleh terlepas), sedang (pengetahuan dan kekuasaan) Allah meliputi orang yang kafir itu."</p>
+        <p class="quranic">سورة البقرة: 2: 19</p>
+      </div>
+      
+      <p><strong>2. Tasybih (Perumpamaan/Simile)</strong></p>
+      <p>Salah satu perumpamaan yang Allah SWT nyatakan dalam Al-Quran adalah mengenai manusia yang syirik atau kafir yang memohon pertolongan daripada pelindung selain Allah. Kelemahan objek ini diumpamakan seperti sarang labah-labah, yang sangat nipis dan mudah dihancurkan.</p>
+      
+      <div style="background:rgba(14,165,233,0.08); border-left:4px solid var(--primary); padding:15px 20px; margin:20px 0; border-radius:0 8px 8px 0;">
+        <p><strong>Terjemahan:</strong> "Misal bandingan orang yang menjadikan benda-benda yang lain dari Allah sebagai pelindung (yang diharapkan pertolongannya) adalah seperti labah-labah yang membuat sarang (untuk menjadi tempat perlindungannya), padahal sesungguhnya sarang yang paling rapuh (mudah hancur) ialah sarang labah-labah, kalaulah mereka orang-orang yang berpengetahuan."</p>
+        <p class="quranic">سورة العنكبوت: 29: 41</p>
+      </div>
+      
+      <p><strong>3. Pengulangan</strong></p>
+      <p>Terdapat ayat soalan yang diulang-ulang di dalam surah al-Rahman, malah ia juga adalah ayat penegasan kewajiban hamba Allah SWT untuk mensyukuri segala nikmat yang dianugerahkan oleh Allah SWT kepada mereka (Jalal al-Din al-Suyuti, 2010, 2: 986).</p>
+      
+      <div style="background:rgba(14,165,233,0.08); border-left:4px solid var(--primary); padding:15px 20px; margin:20px 0; border-radius:0 8px 8px 0;">
+        <p><strong>Terjemahan:</strong> "Maka nikmat Tuhan kamu yang manakah yang kamu dustakan?"</p>
+        <p class="quranic">سورة الرحمن: 55: 13</p>
+      </div>
+
+      <h3>Mukjizat Syariat (Tasyri')</h3>
+      <p>Al-Quran adalah kitab wahyu yang lengkap dengan hukum-hakam dan panduan tentang cara pelaksanaannya. Hukum-hakam ini merangkumi pelbagai aspek kehidupan seperti peraturan sosial, makanan, ibadah, dan sebagainya.</p>
+      
+      <p>Setiap arahan dan larangan bertujuan untuk kebaikan dan kesjahteraan manusia sendiri. Bukti-bukti yang mendukung kebaikan ini dapat dilihat melalui kajian saintifik dalam bidang seperti sosiologi, ekonomi, dan perubatan.</p>
+
+      <h3>Mukjizat Ghaibiyy</h3>
+      <p>Mukjizat al-Quran juga turut berlaku dalam perihal cerita-cerita ghaibiyyat dan sejarah umat terdahulu hatta peristiwa akan datang. Malah kemukjizatan al-Quran ini turut diakui oleh sarjana dan ahli sejarah barat.</p>
+      
+      <p>Sebagai contoh kisah Ashab al-Kahfi dan kuantiti bilangan hari mereka ditidurkan oleh Allah SWT adalah selama 309 tahun.</p>
+      
+      <div style="background:rgba(14,165,233,0.08); border-left:4px solid var(--primary); padding:15px 20px; margin:20px 0; border-radius:0 8px 8px 0;">
+        <p><strong>Terjemahan:</strong> "Dan mereka telah tinggal tidur dalam gua mereka: Tiga ratus tahun dengan kiraan (Ahli Kitab) dan sembilan lagi (dengan kiraan kamu)."</p>
+        <p class="quranic">سورة الكهف: 18: 25</p>
+      </div>
+
+      <h3>Mukjizat Numerikal ('Adady)</h3>
+      <p>Mukjizat Numeral antara mukjizat yang masih cuba diteliti oleh ulama Islam. Al-Quran menyebut berbagai bilangan angka, baik bilangan nombor asli, bilangan bertingkat, mahupun bilangan pecahan.</p>
+
+      <h3>Mukjizat Ilmu</h3>
+
+Wazif, [14/11/2025 8:45 PM]
+<p>Al-Quran mengandungi pelbagai ilmu pengetahuan yang hanya dapat dibuktikan dengan kemajuan sains moden, menunjukkan bahawa ia bukanlah ciptaan manusia.</p>
+      
+      <p>Al-Quran juga terpelihara daripada sebarang kesalahan dan percanggahan, serta tidak mungkin merupakan hasil ciptaan manusia. Kesempurnaan dan kesucian kandungan Al-Quran menjadi bukti bahawa ia merupakan wahyu yang pasti dan sangat diperlukan oleh manusia sebagai panduan hidup.</p>
+    </div>
+  </div>
+
+</div>
+
+<footer>
+  &copy; <script>document.write(new Date().getFullYear())</script> Nota Akidah Islam — Konsep Al-Kitab, Suhuf & Wahyu.
+</footer>
+
+<script>
+// JS untuk fungsi buka-tutup accordion
+const accordions = document.querySelectorAll('.accordion');
+accordions.forEach(acc => {
+  acc
+    .querySelector('.accordion-header')
+    .addEventListener('click', () => {
+      acc.classList.toggle('active');
+    });
+});
+</script>
+
+</body>
+</html>

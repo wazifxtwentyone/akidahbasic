@@ -1,0 +1,470 @@
+<!doctype html>
+<html lang="ms">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Konsep Malaikat, Jin & Syaitan</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Scheherazade+New:wght@700&display=swap');
+
+:root {
+  --primary:#0ea5e9;   /* biru terang */
+  --dark:#0f172a;      /* hitam kebiruan */
+  --accent:#3b82f6;
+  --bg:#020617;
+  --text:#f1f5f9;
+  --card-bg:rgba(255,255,255,0.05);
+  --radius:16px;
+  --transition: all 0.4s ease;
+}
+
+body {
+  margin:0;
+  font-family:'Inter',sans-serif;
+  background:linear-gradient(180deg,#0f172a 0%,#000 100%);
+  color:var(--text);
+  min-height:100vh;
+  padding:20px;
+  overflow-x:hidden;
+}
+
+header {
+  text-align:center;
+  padding:40px 20px 20px;
+  position:relative;
+}
+
+header h1 {
+  font-size:40px;
+  color:var(--primary);
+  font-weight:700;
+  letter-spacing:1px;
+  text-shadow:0 0 20px rgba(59,130,246,0.6);
+}
+
+header p {
+  color:#cbd5e1;
+  font-size:16px;
+}
+
+/* BUTTON BACK */
+.back-btn {
+  display:inline-block;
+  margin:20px;
+  padding:8px 18px;
+  background:rgba(14,165,233,0.08);
+  border:1px solid var(--primary);
+  border-radius:12px;
+  text-decoration:none;
+  color:var(--primary);
+  font-weight:600;
+  transition:0.3s ease;
+}
+.back-btn:hover{
+  background:var(--primary);
+  color:#0f172a;
+  box-shadow:0 0 12px rgba(14,165,233,0.6);
+  transform:translateY(-3px);
+}
+
+/* accordion */
+.container {
+  max-width:900px;
+  margin:50px auto;
+}
+
+.accordion {
+  background:var(--card-bg);
+  border:1px solid rgba(59,130,246,0.3);
+  border-radius:var(--radius);
+  margin-bottom:20px;
+  overflow:hidden;
+  box-shadow:0 8px 30px rgba(14,165,233,0.1);
+  backdrop-filter:blur(8px);
+}
+
+.accordion-header {
+  cursor:pointer;
+  padding:20px 24px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  transition:var(--transition);
+  position:relative;
+}
+
+.accordion-header:hover {
+  background:rgba(14,165,233,0.08);
+}
+
+.accordion-header h2 {
+  font-size:20px;
+  margin:0;
+  color:var(--primary);
+  text-shadow:0 0 10px rgba(14,165,233,0.5);
+}
+
+.accordion-header span {
+  font-size:22px;
+  color:var(--accent);
+  transition:transform 0.4s ease;
+}
+
+.accordion-content {
+  max-height:0;
+  overflow:hidden;
+  transition:max-height 0.6s ease, opacity 0.6s ease;
+  opacity:0;
+  padding:0 24px;
+}
+
+.accordion.active .accordion-content {
+  max-height:1200px;
+  opacity:1;
+  padding:20px 24px 30px;
+}
+
+.accordion.active .accordion-header span {
+  transform:rotate(45deg);
+}
+
+p,li {
+  color:#e2e8f0;
+  line-height:1.7;
+  font-size:15px;
+}
+
+ul {padding-left:20px;}
+
+strong {color:#93c5fd;}
+
+.quranic {
+  font-family:'Scheherazade New',serif;
+  font-size:22px;
+  text-align:right;
+  color:#e0f2fe;
+  text-shadow:0 0 15px rgba(14,165,233,0.5);
+  margin-top:16px;
+}
+
+footer {
+  text-align:center;
+  margin-top:40px;
+  color:#94a3b8;
+  font-size:14px;
+  border-top:1px solid rgba(255,255,255,0.1);
+  padding-top:12px;
+}
+
+/* butang hover effect */
+.accordion-header::after {
+  content:"";
+  position:absolute;
+  inset:0;
+  opacity:0;
+  background:linear-gradient(90deg,rgba(59,130,246,0.15),transparent 80%);
+  transition:opacity 0.3s;
+}
+
+.accordion-header:hover::after {
+  opacity:1;
+}
+
+/* Table styling */
+table {
+  width:100%;
+  border-collapse:collapse;
+  margin:20px 0;
+}
+
+th, td {
+  padding:12px 15px;
+  text-align:left;
+  border-bottom:1px solid rgba(255,255,255,0.1);
+}
+
+th {
+  background:rgba(14,165,233,0.1);
+  color:var(--primary);
+  font-weight:600;
+}
+
+tr:hover {
+  background:rgba(255,255,255,0.03);
+}
+
+/* Special styling for comparison sections */
+.comparison {
+  display:flex;
+  gap:20px;
+  margin:20px 0;
+}
+
+.comparison-item {
+  flex:1;
+  background:rgba(255,255,255,0.03);
+  padding:15px;
+  border-radius:12px;
+  border:1px solid rgba(255,255,255,0.1);
+}
+
+.comparison-item h3 {
+  color:var(--primary);
+  margin-top:0;
+  border-bottom:1px solid rgba(255,255,255,0.1);
+  padding-bottom:10px;
+}
+
+/* Highlight box */
+.highlight {
+  background:rgba(14,165,233,0.08);
+  border-left:4px solid var(--primary);
+  padding:15px 20px;
+
+margin:20px 0;
+  border-radius:0 8px 8px 0;
+}
+
+/* Responsive */
+@media (max-width:768px) {
+  .comparison {
+    flex-direction:column;
+  }
+  
+  header h1 {
+    font-size:32px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>Konsep Malaikat, Jin & Syaitan</h1>
+  <p></p>
+</header>
+
+<!-- BUTTON BACK -->
+<a href="asas_akidah.html" class="back-btn">← Kembali</a>
+
+<div class="container">
+
+  <!-- 1 -->
+  <div class="accordion">
+    <div class="accordion-header">
+      <h2>Konsep Al-Malaikah</h2><span>＋</span>
+    </div>
+    <div class="accordion-content">
+      <p>Konsep al-Malaikah merupakan satu entiti yang penting yang menjadi penghubung di antara al-Illahiyah dan al-Nubuwwah iaitu dengan membawa al-Risalah atau al-Kitab.</p>
+      <p>Dari sudut etimologi iaitu menurut Lisan 'Arab, istilah "Malaikat" itu sendiri terbentuk daripada kata <strong>al-malak</strong> (الملَك) yang bermaksud kekuatan dan ia juga berasal daripada perkataan <strong>al-Aluk</strong> (الءلوك) membawa makna utusan atau pembawa berita (Ibn Manzur, 1966, 4269).</p>
+      <p>Makna ini berkait rapat dengan peranan malaikat sebagai utusan Allah yang bertugas menyampaikan wahyu.</p>
+      
+      <div class="highlight">
+        <p><strong>Terjemahan:</strong> "...perkara yang ghaib dan mendirikan... serta membelanjakan (mendermakan) sebahagian dari rezeki yang Kami berikan kepada mereka."</p>
+        <p class="quranic">سورة البقرة 2:3</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- 2 -->
+  <div class="accordion">
+    <div class="accordion-header">
+      <h2>Ciri-Ciri Al-Malaikah</h2><span>＋</span>
+    </div>
+    <div class="accordion-content">
+      <ul>
+        <li><strong>Ghaib & menjelma</strong> - Malaikat dicipta daripada cahaya dan boleh menjelma dalam bentuk tertentu</li>
+        <li><strong>Tidak makan & minum</strong> - Malaikat tidak mempunyai keperluan seperti manusia</li>
+        <li><strong>Bukan lelaki atau perempuan</strong> - Malaikat tidak mempunyai jantina</li>
+        <li><strong>Tidak derhaka</strong> - Malaikat sentiasa taat kepada Allah SWT</li>
+        <li><strong>Tidak bosan & letih</strong> - Malaikat sentiasa beribadah tanpa rasa penat</li>
+        <li><strong>Kerap jelma lelaki</strong> - Apabila menjelma, malaikat biasanya dalam bentuk lelaki</li>
+        <li><strong>Mempunyai sayap</strong> - Sebagaimana disebut dalam al-Quran</li>
+      </ul>
+      
+      <p><strong>Rujukan:</strong> Maryam: 19:17, al-Tahrim: 66, al-Anbiya: 21:19-20, Fatir: 35:1, al-Najm: 53:27, al-Dhariyat: 51:24-28, al-Bukhari: 855, al-Baqarah: 30, al-Tirmidhi: 3233, al-Bukhari: 4800, al-Zumar: 39:69, al-Takwir: 81:20, al-Ma'arij: 70:4, al-Nazi'at: 79:3-5</p>
+    </div>
+  </div>
+
+  <!-- 3 -->
+  <div class="accordion">
+    <div class="accordion-header">
+      <h2>Nama-Nama Malaikat & Tugasnya</h2><span>＋</span>
+    </div>
+    <div class="accordion-content">
+      <table>
+        <thead>
+          <tr>
+            <th>Nama Malaikat</th>
+            <th>Tugas</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Jibril</td>
+            <td>Pembawa wahyu</td>
+          </tr>
+          <tr>
+            <td>Mikail</td>
+            <td>Mengatur rezeki & hujan</td>
+          </tr>
+          <tr>
+            <td>Israfil</td>
+            <td>Penunggu sangkakala</td>
+          </tr>
+          <tr>
+            <td>Malalkat Maut</td>
+            <td>Mencabut nyawa</td>
+          </tr>
+          <tr>
+            <td>Munkar & Nakir</td>
+            <td>Penyoal di dalam kubur</td>
+          </tr>
+          <tr>
+            <td>Ridhuan</td>
+            <td>Penjaga syurga</td>
+          </tr>
+          <tr>
+            <td>Malik</td>
+            <td>Penjaga neraka</td>
+          </tr>
+          <tr>
+            <td>Raqib & Atid</td>
+            <td>Pencatat amalan (Kiraman Katibin)</td>
+          </tr>
+          <tr>
+            <td>Hafazah</td>
+            <td>Penjaga manusia</td>
+          </tr>
+          <tr>
+            <td>Harut & Marut</td>
+            <td>Pengajar sihir</td>
+          </tr>
+
+<tr>
+            <td>al-Ra'ddu</td>
+            <td>Pengatur kilat & awan</td>
+          </tr>
+          <tr>
+            <td>al-Sayyalun</td>
+            <td>Pengirim selawat</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <!-- 4 -->
+  <div class="accordion">
+    <div class="accordion-header">
+      <h2>Konsep Jin dan Syaitan</h2><span>＋</span>
+    </div>
+    <div class="accordion-content">
+      <p>Jin adalah makhluk yang terlindung atau tersembunyi daripada pandangan mata kasar manusia, dan istilahnya diambil daripada perkataan <strong>janin</strong> iaitu sesuatu yang tersembunyi di dalam perut ibunya (Abu Bakar Jabir al Jaza'iri, 2014, 240).</p>
+      <p>Manakala <strong>mijan</strong> pula merujuk kepada perisai yang melindungi manusia iaitu terhadap daripada dilihat (Umar Sulaiman al-Asyqa, 2014, 2: 167-168).</p>
+      
+      <div class="highlight">
+        <p><strong>Terjemahan:</strong> "Sesungguhnya dia (iblis) dan pengikut-pengikutnya melihat kamu dari suatu tempat yang kamu tidak dapat melihat mereka..."</p>
+        <p class="quranic">سورة الأعراف: 7: 27</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- 5 -->
+  <div class="accordion">
+    <div class="accordion-header">
+      <h2>Perbandingan Jin dan Syaitan</h2><span>＋</span>
+    </div>
+    <div class="accordion-content">
+      <div class="comparison">
+        <div class="comparison-item">
+          <h3>Jin</h3>
+          <ul>
+            <li>Dicipta daripada api</li>
+            <li>Tujuan ciptaan: mengabdikan diri</li>
+            <li>Ada yang patuh dan ingkar</li>
+            <li>Bersama-sama manusia</li>
+            <li>Boleh beriman atau kafir</li>
+          </ul>
+        </div>
+        <div class="comparison-item">
+          <h3>Syaitan</h3>
+          <ul>
+            <li>Jin yang ingkar</li>
+            <li>Tentera Iblis</li>
+            <li>Berjanji menyesatkan manusia</li>
+            <li>Menyeru kejahatan</li>
+            <li>Menyesatkan manusia</li>
+          </ul>
+        </div>
+      </div>
+      
+      <p>Dalam perspektif Islam, jin merupakan makhluk yang diciptakan oleh Allah SWT daripada api yang sangat panas atau dari lidah api. Jin seperti manusia, namun berada dalam alam atau dimensi yang berbeza. Mereka juga terikat dengan ujian, dosa, dan kepercayaan dan amalan di kalangan mereka.</p>
+    </div>
+  </div>
+
+  <!-- 6 -->
+  <div class="accordion">
+    <div class="accordion-header">
+      <h2>Nama-Nama Jin</h2><span>＋</span>
+    </div>
+    <div class="accordion-content">
+      <p>Jin, seperti manusia, juga mempunyai nama. Nama yang paling terkenal di kalangan jin adalah <strong>Iblis</strong>, yang merupakan pemimpin jin yang kafir dan musuh utama manusia.</p>
+      <p>Menurut Ibn Abdul Barr, menurut mutakalimin daripada kalangan ahli falsafah dan Bahasa Arab, istilah jin juga mempunyai peringkat dan nama-namanya adalah seperti (Umar Sulayman Ashqat, 2004, 2: 171):</p>
+      
+      <ul>
+        <li><strong>Jinni</strong>: Jin secara umum</li>
+        <li><strong>Amir/Ammar</strong>: Jin yang hidup bersama manusia berkemungkinan ia adalah Qarin</li>
+        <li><strong>Arwah</strong>: Jin yang menganggu anak-anak kecil</li>
+      </ul>
+      
+      <div class="highlight">
+        <p><strong>Terjemahan:</strong> "Sesungguhnya dia (iblis) dan pengikut-pengikutnya melihat kamu dari suatu tempat yang kamu tidak dapat melihat mereka..."</p>
+        <p class="quranic">رواه مسلم: 2813</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- 7 -->
+  <div class="accordion">
+    <div class="accordion-header">
+      <h2>Pembuktian Kewujudan Malaikat dan Jin</h2><span>＋</span>
+    </div>
+    <div class="accordion-content">
+      <p>Berdasarkan dalil-dalil daripada akal, mengenai pembuktian kewujudan jin antaranya:</p>
+      
+      <ol>
+        <li><strong>Keberadaan Makhluk Ghaib Lain Selain Manusia:</strong> Akal menerima bahawa terdapat makhluk lain selain manusia yang diciptakan oleh Allah untuk tujuan yang berbeza.
+
+Wazif, [14/11/2025 8:01 PM]
+Kejadian yang tidak dapat dijelaskan secara fizikal, seperti bisikan jahat atau gangguan ghaib, sering dikaitkan dengan jin.</li>
+        
+        <li><strong>Kebolehan Malaikat dan Jin untuk Melakukan Perkara Luar Biasa:</strong> Akal manusia boleh menerima kewujudan makhluk yang mempunyai kemampuan yang luar biasa berbanding manusia, seperti terbang, bergerak pantas, dan menjadi tidak kelihatan. Kisah-kisah masyarakat tentang pengalaman ghaib dan sihir seringkali dihubungkan dengan jin.</li>
+        
+        <li><strong>Jin sebagai Ujian dan Cabaran kepada Manusia:</strong> Dengan memahami sifat dan ciri-ciri syaitan, kita boleh menjaga hati dan sentiasa memohon perlindungan daripada Allah SWT untuk terhindar dari bisikan dan godaan syaitan yang menyesatkan.</li>
+      </ol>
+    </div>
+  </div>
+
+</div>
+
+<footer>
+  &copy; <script>document.write(new Date().getFullYear())</script> Nota Akidah Islam — Konsep Malaikat, Jin & Syaitan.
+</footer>
+
+<script>
+// JS untuk fungsi buka-tutup accordion
+const accordions = document.querySelectorAll('.accordion');
+accordions.forEach(acc => {
+  acc
+    .querySelector('.accordion-header')
+    .addEventListener('click', () => {
+      acc.classList.toggle('active');
+    });
+});
+</script>
+
+</body>
+</html>

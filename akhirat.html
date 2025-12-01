@@ -1,0 +1,375 @@
+<!doctype html>
+<html lang="ms">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Konsep Al-Sam'iyat: Pasca Kiamat</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
+:root {
+  --primary:#0ea5e9;
+  --accent:#3b82f6;
+  --dark:#0f172a;
+  --bg:#020617;
+  --text:#f1f5f9;
+  --card-bg:rgba(255,255,255,0.05);
+}
+body {
+  margin:0;
+  font-family:'Inter',sans-serif;
+  background:linear-gradient(180deg,#0f172a 0%,#000 100%);
+  color:var(--text);
+  padding:20px;
+  min-height:100vh;
+}
+header{
+  text-align:center;
+  padding:40px 20px;
+}
+header h1{
+  font-size:42px;
+  color:var(--primary);
+  font-weight:700;
+  text-shadow:0 0 20px rgba(14,165,233,0.7);
+}
+header p{
+  font-size:16px;
+  color:#cbd5e1;
+}
+.container{
+  max-width:900px;
+  margin:0 auto;
+}
+
+/* ACCORDION STYLE - DIBUAT MENGIKUT STYLE CARD ASAL */
+.accordion {
+  background:var(--card-bg);
+  border:1px solid rgba(59,130,246,0.3);
+  border-radius:18px;
+  margin-bottom:20px;
+  overflow:hidden;
+  backdrop-filter:blur(6px);
+  box-shadow:0 8px 30px rgba(14,165,233,0.1);
+  transition:0.3s;
+}
+
+.accordion:hover {
+  border-color:var(--primary);
+  box-shadow:0 0 15px rgba(14,165,233,0.6);
+}
+
+.accordion-header {
+  cursor:pointer;
+  padding:25px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  transition:0.3s;
+}
+
+.accordion-header:hover {
+  background:rgba(14,165,233,0.08);
+}
+
+.accordion-header h2 {
+  margin:0;
+  font-size:20px;
+  color:var(--primary);
+  text-shadow:0 0 12px rgba(14,165,233,0.6);
+}
+
+.accordion-header span {
+  font-size:24px;
+  color:var(--accent);
+  transition:transform 0.4s ease;
+}
+
+.accordion-content {
+  max-height:0;
+  overflow:hidden;
+  transition:max-height 0.6s ease;
+  padding:0 25px;
+}
+
+.accordion.active .accordion-content {
+  max-height:5000px;
+  padding:0 25px 25px;
+}
+
+.accordion.active .accordion-header span {
+  transform:rotate(45deg);
+}
+
+/* STYLE KANDUNGAN DALAM ACCORDION */
+.accordion-content p{
+  font-size:14px;
+  margin-top:10px;
+  color:#e2e8f0;
+  line-height: 1.6;
+}
+
+.accordion-content h3 {
+  color: var(--accent);
+  margin-top: 20px;
+  margin-bottom: 10px;
+}
+
+.arabic {
+  font-family: 'Traditional Arabic', serif;
+  font-size: 18px;
+  text-align: right;
+  direction: rtl;
+  margin: 15px 0;
+  padding: 10px;
+  background: rgba(0,0,0,0.2);
+  border-radius: 8px;
+}
+
+.hadith-ref {
+  font-size: 12px;
+  color: #94a3b8;
+  margin-top: 5px;
+  font-style: italic;
+}
+
+ul {
+  margin-left: 20px;
+  line-height: 1.6;
+}
+
+li {
+  margin-bottom: 8px;
+  color:#e2e8f0;
+}
+
+.navigation {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 30px;
+}
+
+.nav-btn {
+  background: var(--card-bg);
+  border: 1px solid rgba(59,130,246,0.3);
+  color: var(--text);
+  padding: 10px 20px;
+  border-radius: 8px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.nav-btn:hover {
+  border-color: var(--primary);
+  box-shadow: 0 0 10px rgba(14,165,233,0.6);
+}
+
+footer{
+  margin-top:40px;
+  text-align:center;
+  color:#94a3b8;
+  font-size:14px;
+  padding-top:15px;
+  border-top:1px solid rgba(255,255,255,0.1);
+}
+
+/* ✅ BACK BUTTON CSS */
+.back-btn {
+  display:inline-block;
+  margin:20px 0;
+  padding:8px 18px;
+  background:rgba(14,165,233,0.08);
+  border:1px solid var(--primary);
+  border-radius:12px;
+  text-decoration:none;
+  color:var(--primary);
+  font-weight:600;
+  transition:0.3s ease;
+}
+.back-btn:hover{
+  background:var(--primary);
+  color:#0f172a;
+  box-shadow:0 0 12px rgba(14,165,233,0.6);
+  transform:translateY(-3px);
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>Konsep Al-Sam'iyat: Pasca Kiamat</h1>
+  <p></p>
+</header>
+
+<!-- ✅ BACK BUTTON -->
+<a href="asas_akidah.html" class="back-btn">← Kembali</a>
+
+<div class="container">
+
+  <!-- ACCORDION 1: Al-Qiyamah -->
+  <div class="accordion">
+    <div class="accordion-header">
+      <h2>Al-Qiyamah</h2>
+      <span>+</span>
+    </div>
+    <div class="accordion-content">
+      <p>Pasca al-Qiyamah merupakan bahagian yang paling penting dalam keseluruhan perbahasan mengenai al-sam'iyat.</p>
+    </div>
+  </div>
+
+  <!-- ACCORDION 2: Sangkakala kedua -->
+  <div class="accordion">
+    <div class="accordion-header">
+      <h2>Sangkakala kedua</h2>
+      <span>+</span>
+    </div>
+    <div class="accordion-content">
+      <p>Jarak antara sangkakala pertama dan kedua adalah 40 (iaitu sesuatu digit yang tidak ditentukan kuantitinya yang sebenar). Dan sebelum berlakunya sangkakala kedua, Allah SWT telah menurunkan hujan yang membasahi padang mahsyar bagi menghidupkan makhluk-Nya daripada kubur-kubur mereka, khususnya manusia yang tercipta semua daripada tulang ekor mereka.</p>
+      
+      <p class="arabic">"أنَارَ تَظَلَ سَعْرَاتَ الْمُصْرُ عَنْدَهُ أَرْبَعُونَ..."</p>
+      
+      <p><strong>Hadis Rasulullah SAW:</strong> "Antara dua tiupan sangkakala adalah empat puluh." Para sahabat bertanya: "Empat puluh hari?" Beliau (Abu Hurairah RA) menjawab: "Abu enggan menjawab." Mereka bertanya lagi: "Empat puluh bulan?" Beliau menjawab: "Abu enggan menjawab." Mereka bertanya lagi: "Empat puluh tahun?" Beliau menjawab: "Abu enggan menjawab." Kemudian Rasulullah SAW bersabda: "Kemudian Allah menurunkan air dari langit, maka manusia akan tumbuh (hidup) seperti tumbuhnya tumbuhan. Tidak ada dari manusia yang tersisa kepada satu tulang, iaitu tulang ekor, dan dari tulang itulah manusia akan dibangkitkan pada hari kiamat."</p>
+      
+      <p class="hadith-ref">Riwayat Bukhari: 4935</p>
+      
+      <h3>Roh Selepas Sangkakala Pertama</h3>
+      <p>Terdapat sebuah hadis yang penting menggambarkan situasi yang berlaku semasa kebangkitan semula dan sangkakala kedua. Dalam perbahasan mengenai hadis ini, terdapat pandangan menyebut bahwa roh yang sudah dimatikan semasa berlakunya sangkakala tidak akan merasai kedahsyatan hari al-Qiyamah. Namun roh-roh ini akan dipengsankan, manakala makhluk yang masih lagi hidup akan merasainya.</p>
+    </div>
+  </div>
+
+  <!-- ACCORDION 3: Pintu Syurga -->
+  <div class="accordion">
+    <div class="accordion-header">
+      <h2>Pintu Syurga</h2>
+      <span>+</span>
+    </div>
+    <div class="accordion-content">
+      <p>Tentang pintu-pintu syurga yang lain yang berbeza daripada riwayat di atas, terdapat hadis yang menerangkan mengenainya iaitu lapan pintu untuk memasuki syurga. Dan ini berbeza daripada konsep tingkatan darjat syurga.</p>
+      
+      <p class="arabic">"حسابه أفقًا ربيعٌ كلام الله السياحة للعامل..."</p>
+      
+      <p><strong>Hadis Rasulullah SAW:</strong> "Sesungguhnya di dalam syurga terdapat lapan pintu..."</p>
+      
+      <p class="hadith-ref">Riwayat Muslim: 181</p>
+    </div>
+  </div>
+
+  <!-- ACCORDION 4: Tingkatan Syurga -->
+  <div class="accordion">
+    <div class="accordion-header">
+      <h2>Tingkatan Syurga</h2>
+      <span>+</span>
+    </div>
+    <div class="accordion-content">
+      <p>Terdapat beberapa hadis menyebutkan bahawa syurga itu terdapat 100 tingkat dan yang tertingginya adalah syurga Firdaus.</p>
+      
+      <p class="arabic">"إنَّ فِي الجَنَّةِ مِائَةَ دَرَجَةٍ أَعْدَهَا اللَّهُ لِلْمُجَاهِدِينَ فِي سَبِيلِهِ، مَا بَيْنَ الدَّرَجَتَيْنِ كَمَا بَيْنَ السَّمَاءِ وَالأَرْضِ، فَإِذَا سَأَلْتُمُ اللَّهَ فَسَلُوهُ الْفِرْدَوْسَ، فَإِنَّهُ أَوْسَعُ أَجْمَةٍ وَأَعْلَاهَا، وَفَوْقَهُ عَرْشُ الرَّحْمَنِ، وَمِنْهُ تَفَجَّرُ أَنْهَارُ الْجَنَّةِ."</p>
+      
+      <p><strong>Terjemahan:</strong> <em>"Sesungguhnya di dalam syurga terdapat seratus tingkatan yang Allah SWT sediakan untuk orang-orang yang berjihad di jalan-Nya, jarak di antara setiap tingkat itu adalah seperti (jarak) antara langit dan bumi. Jika kamu semua meminta kepada Allah, maka mintalah kepada-Nya syurga Firdaus, kerana ia merupakan syurga paling luas dan paling tinggi (tingkatannya)."</em></p>
+      
+      <p class="hadith-ref">Riwayat Muslim: 234</p>
+    </div>
+  </div>
+
+  <!-- ACCORDION 5: Jenis-jenis Syurga dalam Al-Quran -->
+  <div class="accordion">
+    <div class="accordion-header">
+      <h2>Jenis-jenis Syurga dalam Al-Quran</h2>
+      <span>+</span>
+    </div>
+    <div class="accordion-content">
+      <h3>1. Jannah al-Firdaus</h3>
+      <p>Antara kelebihan <em>Jannah al-Firdaus</em> ialah ia adalah yang tertinggi dan paling tengah kedudukannya. Rasulullah SAW bersabda: "Apabila kamu meminta kepada Allah, maka mintalah syurga Firdaus. Sesungguhnya ia adalah syurga yang paling tengah dan paling tinggi. Di atasnya terdapat Arasy ar-Rahman dan daripadanya mengalir sungai-sungai syurga."</p>
+      <p>Allah SWT berfirman: <em>"Sesungguhnya orang-orang yang beriman dan beramal soleh, bagi mereka disediakan syurga Firdaus sebagai tempat tinggal."</em> (Surah al-Kahfi: 18: 107)</p>
+      
+      <h3>2. Jannah al-'Adn atau Eden</h3>
+      <p>Syurga al-'Adn disediakan bagi orang-orang yang bertaqwa, beriman dan beramal soleh. Allah berfirman: <em>"(Bagi) orang-orang yang beriman dan mengerjakan amal-amal yang soleh, bagi mereka syurga-syurga 'Adn yang mengalir di bawahnya sungai-sungai. Di situlah mereka kekal selama-lamanya."</em> (Surah al-Taubah: 9:72)</p>
+      
+      <h3>3. Jannah al-Na'im</h3>
+      <p>Ciri-ciri penghuni syurga al-Na'im ialah orang yang beriman dan beramal soleh. Allah SWT berfirman: <em>"Sesungguhnya orang-orang yang beriman dan beramal soleh, bagi mereka syurga kenikmatan (Na'im)."</em> (Surah Luqman: 31:8)</p>
+      
+      <h3>4. Jannah al-Ma'wa</h3>
+      <p>Kedudukan syurga al-Ma'wa adalah berhampiran dengan Sidrat al-Muntaha. Allah SWT berfirman: <em>"Di sisi Sidrat al-Muntaha, di situ syurga tempat tinggal (Jannah al-Ma'wa)."</em> (Surah al-Najm: 53: 14-15)</p>
+      
+      <h3>5. Jannah al-Khuld</h3>
+      <p>Syurga al-Khuld merupakan gambaran jelas mengenai sifat makhluk khususnya ahli syurga memiliki sifat kekekalan setelah diizinkan Allah SWT. Allah SWT berfirman: <em>"Katakanlah (Muhammad), 'Apakah (balasan) yang demikian itu lebih baik, ataukah syurga yang kekal (Jannat al-Khuld) yang dijanjikan kepada orang-orang yang bertaqwa sebagai balasan dan tempat kembali mereka?"</em> (Surah al-Furqan: 25: 15)</p>
+    </div>
+  </div>
+
+  <!-- ACCORDION 6: Telaga Al-Haudh -->
+  <div class="accordion">
+    <div class="accordion-header">
+      <h2>Telaga Al-Haudh</h2>
+      <span>+</span>
+    </div>
+    <div class="accordion-content">
+      <p>Telaga al-Haudh adalah telaga Nabi Muhammad SAW yang akan diberikan kepada umatnya pada hari kiamat...</p>
+
+      <p class="arabic">"توخي صورة شيء ..." </p>
+
+      <p>Terjemahan: <em>"Jaraknya sejauh satu bulan perjalanan..."</em></p>
+
+      <p class="hadith-ref">Riwayat Bukhari: 6579</p>
+    </div>
+  </div>
+
+  <!-- ACCORDION 7: Syafaat -->
+  <div class="accordion">
+    <div class="accordion-header">
+      <h2>Syafaat</h2>
+      <span>+</span>
+    </div>
+    <div class="accordion-content">
+      <p>Syafaat adalah pertolongan yang diberikan oleh Nabi Muhammad SAW dan para nabi lainnya kepada umat manusia di hari kiamat...</p>
+
+      <p class="arabic">"قُل لِّلَّهِ الشَّفَاعَةُ..."</p>
+
+      <p>Terjemahan: <em>"Katakanlah, 'Allah sahajalah...'"</em></p>
+
+      <p class="hadith-ref">Surah al-Zumar: 39:44</p>
+    </div>
+  </div>
+
+</div>
+
+
+
+<footer>
+  &copy; <script>document.write(new Date().getFullYear())</script> Asas Aqidah Islam.
+</footer>
+
+<script>
+// JavaScript untuk accordion
+const accordions = document.querySelectorAll('.accordion');
+
+accordions.forEach(accordion => {
+  const header = accordion.querySelector('.accordion-header');
+  
+  header.addEventListener('click', () => {
+    // Toggle class active pada accordion yang diklik
+    accordion.classList.toggle('active');
+    
+    // Tutup accordion lain jika perlu
+    // accordions.forEach(otherAcc => {
+    //   if (otherAcc !== accordion && otherAcc.classList.contains('active')) {
+    //     otherAcc.classList.remove('active');
+    //   }
+    // });
+  });
+});
+
+// Fungsi untuk navigation button (jika ada loading spinner)
+const navBtns = document.querySelectorAll('.nav-btn');
+navBtns.forEach(btn => {
+  btn.addEventListener('click', e => {
+    e.preventDefault();
+    const link = btn.href;
+    // Optional: Tambah loading animation jika diperlukan
+    setTimeout(() => { window.location.href = link; }, 300);
+  });
+});
+</script>
+
+</body>
+</html>

@@ -1,0 +1,406 @@
+<!doctype html>
+<html lang="ms">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Nabi dan Rasul</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
+:root {
+  --primary:#0ea5e9;
+  --accent:#3b82f6;
+  --dark:#0f172a;
+  --bg:#020617;
+  --text:#f1f5f9;
+  --card-bg:rgba(255,255,255,0.05);
+}
+body {
+  margin:0;
+  font-family:'Inter',sans-serif;
+  background:linear-gradient(180deg,#0f172a 0%,#000 100%);
+  color:var(--text);
+  padding:20px;
+  min-height:100vh;
+}
+header{
+  text-align:center;
+  padding:40px 20px;
+}
+header h1{
+  font-size:42px;
+  color:var(--primary);
+  font-weight:700;
+  text-shadow:0 0 20px rgba(14,165,233,0.7);
+}
+header p{
+  font-size:16px;
+  color:#cbd5e1;
+}
+.container{
+  max-width:900px;
+  margin:0 auto;
+}
+
+/* ACCORDION STYLE - DIBUAT MENGIKUT STYLE CARD ASAL */
+.accordion {
+  background:var(--card-bg);
+  border:1px solid rgba(59,130,246,0.3);
+  border-radius:18px;
+  margin-bottom:20px;
+  overflow:hidden;
+  backdrop-filter:blur(6px);
+  box-shadow:0 8px 30px rgba(14,165,233,0.1);
+  transition:0.3s;
+}
+
+.accordion:hover {
+  border-color:var(--primary);
+  box-shadow:0 0 15px rgba(14,165,233,0.6);
+}
+
+.accordion-header {
+  cursor:pointer;
+  padding:25px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  transition:0.3s;
+}
+
+.accordion-header:hover {
+  background:rgba(14,165,233,0.08);
+}
+
+.accordion-header h2 {
+  margin:0;
+  font-size:20px;
+  color:var(--primary);
+  text-shadow:0 0 12px rgba(14,165,233,0.6);
+}
+
+.accordion-header span {
+  font-size:24px;
+  color:var(--accent);
+  transition:transform 0.4s ease;
+}
+
+.accordion-content {
+  max-height:0;
+  overflow:hidden;
+  transition:max-height 0.6s ease;
+  padding:0 25px;
+}
+
+.accordion.active .accordion-content {
+  max-height:5000px;
+  padding:0 25px 25px;
+}
+
+.accordion.active .accordion-header span {
+  transform:rotate(45deg);
+}
+
+/* STYLE KANDUNGAN DALAM ACCORDION */
+.accordion-content p{
+  font-size:14px;
+  margin-top:10px;
+  color:#e2e8f0;
+  line-height: 1.6;
+}
+
+.accordion-content h3 {
+  color: var(--accent);
+  margin-top: 20px;
+  margin-bottom: 10px;
+}
+
+.arabic {
+  font-family: 'Traditional Arabic', serif;
+  font-size: 18px;
+  text-align: right;
+  direction: rtl;
+  margin: 15px 0;
+  padding: 10px;
+  background: rgba(0,0,0,0.2);
+  border-radius: 8px;
+}
+
+.hadith-ref {
+  font-size: 12px;
+  color: #94a3b8;
+  margin-top: 5px;
+  font-style: italic;
+}
+
+ul {
+  margin-left: 20px;
+  line-height: 1.6;
+}
+
+li {
+  margin-bottom: 8px;
+  color:#e2e8f0;
+}
+
+.navigation {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 30px;
+}
+
+.nav-btn {
+  background: var(--card-bg);
+  border: 1px solid rgba(59,130,246,0.3);
+  color: var(--text);
+  padding: 10px 20px;
+  border-radius: 8px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.nav-btn:hover {
+  border-color: var(--primary);
+  box-shadow: 0 0 10px rgba(14,165,233,0.6);
+}
+
+footer{
+  margin-top:40px;
+  text-align:center;
+  color:#94a3b8;
+  font-size:14px;
+  padding-top:15px;
+  border-top:1px solid rgba(255,255,255,0.1);
+}
+
+/* ✅ BACK BUTTON CSS */
+.back-btn {
+  display:inline-block;
+  margin:20px 0;
+  padding:8px 18px;
+  background:rgba(14,165,233,0.08);
+  border:1px solid var(--primary);
+  border-radius:12px;
+  text-decoration:none;
+  color:var(--primary);
+  font-weight:600;
+  transition:0.3s ease;
+}
+.back-btn:hover{
+  background:var(--primary);
+  color:#0f172a;
+  box-shadow:0 0 12px rgba(14,165,233,0.6);
+  transform:translateY(-3px);
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>Konsep Nabi dan Rasul</h1>
+  <p></p>
+</header>
+
+<!-- ✅ BACK BUTTON -->
+<a href="asas_akidah.html" class="back-btn">← Kembali</a>
+
+<div class="container">
+
+  <!-- ACCORDION 1: Konsep Al-Nubuwwah -->
+  <div class="accordion">
+    <div class="accordion-header">
+      <h2>Konsep Al-Nubuwwah</h2>
+      <span>+</span>
+    </div>
+    <div class="accordion-content">
+      <h3>Bukti Pengutusan</h3>
+      <p>Nabi dan Rasul adalah manusia terpilih yang diutus oleh Allah SWT dengan amanah wahyu untuk menyampaikan risalah kepada manusia.</p>
+      
+      <h3>Ciri-ciri Utama:</h3>
+      <ul>
+        <li><strong>Manusia Terpilih:</strong> Dipilih oleh Allah dari kalangan manusia biasa</li>
+        <li><strong>Amanah dengan Wahyu:</strong> Menerima wahyu dari Allah SWT</li>
+        <li><strong>Menyampaikan Risalah:</strong> Bertugas menyampaikan ajaran Allah</li>
+        <li><strong>Contoh Teladan:</strong> Memberi contoh dalam akhlak dan ibadah</li>
+      </ul>
+      
+      <p class="arabic">"في واحد أفضل من جميع"</p>
+      <p><strong>Terjemahan:</strong> "Seorang Nabi itu lebih terbaik daripada keseluruhan para wali."</p>
+    </div>
+  </div>
+
+  <!-- ACCORDION 2: Sifat Nabi dan Rasul -->
+  <div class="accordion">
+    <div class="accordion-header">
+      <h2>Sifat Nabi dan Rasul</h2>
+      <span>+</span>
+    </div>
+    <div class="accordion-content">
+      <p>Para nabi dan rasul adalah manusia pilihan Allah yang dipilih untuk menyampaikan wahyu dan menimpin umat manusia. Ulama telah menyepakati beberapa sifat penting yang perlu ada serta wajib dimiliki oleh setiap nabi dan rasul:</p>
+      
+      <h3>Sifat Wajib:</h3>
+      <ul>
+        <li><strong>Siddiq:</strong> Benar dalam perkataan dan perbuatan</li>
+        <li><strong>Amanah:</strong> Dapat dipercayai</li>
+        <li><strong>Fatanah:</strong> Bijaksana</li>
+        <li><strong>Tabligh:</strong> Menyampaikan wahyu</li>
+      </ul>
+      
+      <h3>Sifat Maksum:</h3>
+      <ul>
+        <li><strong>Bebas dari Dosa Besar:</strong> Terpelihara dari perbuatan dosa besar</li>
+        <li><strong>Bebas dari Syirik:</strong> Tidak pernah menyekutukan Allah</li>
+        <li><strong>Wahyu Maksum:</strong> Penyampaian wahyu terpelihara dari kesalahan</li>
+        <li><strong>Kesilapan diampunkan:</strong> Kesilapan kecil segera ditegur dan diampuni</li>
+      </ul>
+      
+      <h3>Manusiawi:</h3>
+      <p>Para Nabi dan Rasul adalah manusia biasa yang diberi wahyu oleh Allah. Mereka makan, minum, berkahwin, dan mengalami pelbagai keperluan manusiawi lainnya.</p>
+    </div>
+  </div>
+
+  <!-- ACCORDION 3: Nama 25 Nabi dan Rasul -->
+  <div class="accordion">
+    <div class="accordion-header">
+      <h2>Nama 25 Nabi dan Rasul</h2>
+      <span>+</span>
+    </div>
+    <div class="accordion-content">
+      <p>Berikut adalah nama 25 nabi dan rasul yang disepakati oleh jumhur ulama beserta dalilnya di dalam al-Quran:</p>
+      
+      <ol>
+        <li><strong>Nabi Adam AS:</strong> Surah al-Baqarah: 2:31, Surah al-A'raf: 7:19 dan Surah Taha: 20:115</li>
+        <li><strong>Nabi Idris AS:</strong> Surah Maryam: 19:56 dan Surah al-Anbiya: 21:85</li>
+        <li><strong>Nabi Nuh AS:</strong> Surah al-Ankabut: 29:14, Surah Hud: 11:25 dan Surah al-Qamar: 54:9</li>
+        <li><strong>Nabi Hud AS:</strong> Surah Hud: 11:50, Surah al-A'raf: 7:65 dan Surah al-Haqqah: 69:48</li>
+        <li><strong>Nabi Saleh AS:</strong> Surah Hud: 11:61, Surah Al-A'raf: 7:73 dan Surah al-Shu'ara: 26:141</li>
+        <li><strong>Nabi Ibrahim AS:</strong> Surah al-Baqarah: 2:124, Surah Ibrahim: 14:35 dan Surah al-An'am: 67:4</li>
+        <li><strong>Nabi Lut AS:</strong> Surah Hud: 11:70-74, Surah al-A'raf: 7:80 dan Surah al-Shu'ara: 26:160</li>
+        <li><strong>Nabi Ismail AS:</strong> Surah Maryam: 19:54, Surah al-Saffat: 37:102 dan Surah Sad: 38:48</li>
+        <li><strong>Nabi Ishak AS:</strong> Surah Hud: 11:71, Surah al-Ankabut: 29:27, Surah al-Saffat: 37:112</li>
+        <li><strong>Nabi Yaqub AS:</strong> Surah Yusuf: 12:6, Surah al-Ankabut: 29:27 dan Surah Sad: 38:45</li>
+        <li><strong>Nabi Yusuf AS:</strong> Surah Yusuf: 12:4 dan Surah Ghafir: 40:34</li>
+        <li><strong>Nabi Syu'aib AS:</strong> Surah Hud: 11:84, Surah al-A'raf: 7:85 dan Surah al-Shu'ara: 26:176</li>
+        <li><strong>Nabi Ayyub AS:</strong> Surah Sad: 38:41 dan Surah al-Anbiya: 21:83</li>
+        <li><strong>Nabi Zulkifli AS:</strong> Surah al-Anbiya: 21:85 dan Surah Sad: 38:48</li>
+        <li><strong>Nabi Musa AS:</strong> Surah al-Baqarah: 2:51, Surah Taha: 20:9-98 dan Surah al-Qasas: 28:3-46</li>
+        <li><strong>Nabi Harun AS:</strong> Surah Maryam: 19:53, Surah Taha: 20:25-36 dan Surah al-A'raf: 7:142</li>
+        <li><strong>Nabi Daud AS:</strong> Surah Sad: 38:17, Surah al-Nisa': 4:163 dan Surah Saba': 34:10</li>
+        <li><strong>Nabi Sulaiman AS:</strong> Surah Sad: 38:30, Surah al-Naml: 27:15-44 dan Surah Saba': 34:12-14</li>
+        <li><strong>Nabi Ilyas AS:</strong> Surah al-Saffat: 37:123 dan Surah al-An'am: 6:85</li>
+        <li><strong>Nabi Ilyasa' AS:</strong> Surah al-An'am: 6:86 dan Surah Sad: 38:48</li>
+        <li><strong>Nabi Yunus AS:</strong> Surah al-Anbiya: 21:87 dan Surah al-Saffat: 37:139-148</li>
+        <li><strong>Nabi Zakaria AS:</strong> Surah Maryam: 19:2-11 dan Surah al-Anbiya: 21:89</li>
+        <li><strong>Nabi Yahya AS:</strong> Surah Maryam: 19:12-15 dan Surah al-Anbiya: 21:90</li>
+        <li><strong>Nabi Isa AS:</strong> Surah Maryam: 19:30-34, Surah Ali Imran: 3:45-59 dan Surah al-Maidah: 5:110</li>
+        <li><strong>Nabi Muhammad SAW:</strong> Surah Ali Imran: 3:144, Surah al-Ahzab: 33:40 dan Surah al-Fath: 48:29</li>
+      </ol>
+    </div>
+  </div>
+
+  <!-- ACCORDION 4: Tingkatan Nabi dan Rasul -->
+  <div class="accordion">
+    <div class="accordion-header">
+      <h2>Tingkatan Nabi dan Rasul</h2>
+      <span>+</span>
+    </div>
+    <div class="accordion-content">
+      <p>Para nabi dan rasul dikategorikan dalam beberapa tingkatan berdasarkan keutamaan dan peranan mereka dalam sejarah kenabian.</p>
+      
+      <h3>1. Ulul 'Azmi</h3>
+      <p>Nabi yang memiliki keteguhan hati dan kesabaran luar biasa. Mereka adalah lima nabi utama yang menghadapi ujian dan tugas berat dalam menyampaikan wahyu.</p>
+      <p><strong>Ulul 'Azmi terdiri daripada:</strong> Nabi Nuh AS, Nabi Ibrahim AS, Nabi Musa AS, Nabi Isa AS, Nabi Muhammad SAW.</p>
+      
+      <p class="arabic">"وَإِذْ أَخَذْنَا مِنَ النَّبِيِّينَ مِيثَاقَهُمْ وَمِنْكَ وَمِنْ نُوحٍ وَإِبْرَاهِيمَ وَمُوسَى وَعِيسَى ابْنِ مَرْيَمَ وَأَخَذْنَا مِنْهُمْ مِيثَاقًا غَلِيظًا"</p>
+      <p><strong>Terjemahan:</strong> "Dan (ingatlah) ketika Kami mengambil perjanjian dari para nabi dan dari kamu (sendiri iaitu Nabi Muhammad SAW), dari Nuh, Ibrahim, Musa dan Isa putra Maryam dan Kami telah mengambil dari mereka perjanjian yang teguh." (Surah al-Ahzab: 33:7)</p>
+      
+      <h3>2. Nabi-Nabi Lainnya</h3>
+      <p>Selain Ulul 'Azmi, terdapat nabi-nabi lain yang juga diutus kepada kaumnya dengan tugas tertentu. Setiap nabi memiliki peranan khusus sesuai dengan zaman dan tempat mereka diutus.</p>
+      
+      <p class="arabic">"تِلْكَ الرُّسُلُ فَضَّلْنَا بَعْضَهُمْ عَلَى بَعْضٍ"</p>
+      <p><strong>Terjemahan:</strong> "Para rasul itu Kami lebihkan sebagian mereka atas sebagian yang lain." (Surah al-Baqarah: 2:253)</p>
+      
+      <h3>3. Larangan Membanding-bandingkan</h3>
+      <p>Rasulullah SAW melarang kita untuk mengutamakan satu nabi di atas nabi yang lain dengan cara yang dapat menimbulkan perselisihan atau perpecahan. Ini kerana semua nabi adalah utusan Allah dan memiliki kedudukan yang mulia.</p>
+    </div>
+  </div>
+
+  <!-- ACCORDION 5: Mukjizat dan perbahasannya -->
+  <div class="accordion">
+    <div class="accordion-header">
+      <h2>Mukjizat dan perbahasannya</h2>
+      <span>+</span>
+    </div>
+    <div class="accordion-content">
+      <h3>Jenis-jenis Keajaiban:</h3>
+      <ul>
+        <li><strong>Mukjizat:</strong> Keajaiban yang diberikan kepada Nabi dan Rasul sebagai bukti kenabian</li>
+        <li><strong>Irhas:</strong> Keajaiban yang berlaku sebelum seseorang menjadi nabi</li>
+        <li><strong>Karamah:</strong> Keajaiban yang diberikan kepada wali Allah</li>
+        <li><strong>Maunah:</strong> Pertolongan Allah kepada orang beriman</li>
+        <li><strong>Istidraj:</strong> Keajaiban yang diberikan kepada orang kafir sebagai penangguhan azab</li>
+        <li><strong>Ihanah:</strong> Keajaiban palsu seperti sihir</li>
+        <li><strong>Sihir:</strong> Ilmu hitam yang dilarang dalam Islam</li>
+      </ul>
+      
+      <h3>Fungsi Mukjizat:</h3>
+      <ul>
+        <li><strong>Pembuktian Kenabian:</strong> Membuktikan kebenaran kerasulan</li>
+        <li><strong>Kalahkan Ancaman:</strong> Mengatasi ancaman musuh-musuh dakwah</li>
+        <li><strong>Memuliakan Nabi/Rasul:</strong> Menunjukkan kedudukan khusus nabi</li>
+        <li><strong>Menyesatkan Musuh:</strong> Menunjukkan kelemahan musuh-musuh Allah</li>
+        <li><strong>Membongkar Kesesatan:</strong> Menghancurkan kepercayaan sesat</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- ACCORDION 6: Tokoh lain yang disebut dalam Al-Quran -->
+  <div class="accordion">
+    <div class="accordion-header">
+      <h2>Tokoh lain yang disebut dalam Al-Quran</h2>
+      <span>+</span>
+    </div>
+    <div class="accordion-content">
+      <h3>1. Luqman al-Hakim</h3>
+      <p>Disebut dalam Surah Luqman: 31:12-19. Beliau adalah seorang lelaki yang bijaksana dan beriman kepada Allah SWT.</p>
+      
+      <h3>2. Raja Tubba'</h3>
+      <p>Disebut dalam Surah al-Dukhan: 44:37 dan Surah Qaf: 50:14. Beliau adalah seorang raja yang beriman.</p>
+      <p class="arabic">"لا تَسُبُّوا تُبَّعًا فَإِنَّهُ قَدْ أَسْلَمَ"</p>
+      <p><strong>Hadis Rasulullah SAW:</strong> "Jangan mencela Tubba', sesungguhnya dia telah masuk Islam." (Riwayat Ahmad: 22880)</p>
+      
+      <h3>3. Bal'am bin Ba'ura</h3>
+      <p>Disebut dalam Surah al-A'raf: 7:175-176. Kisah beliau direkodkan di dalam al-Quran sebagai orang yang mendapat al-Kitab namun tersesat kerana duniawi.</p>
+      
+      <h3>4. Ashab al-Kahfi (Penghuni Gua)</h3>
+      <p>Disebut dalam Surah al-Kahfi: 18:9-26. Mereka adalah pemuda-pemuda beriman yang berlindung di dalam gua.</p>
+      
+      <h3>5. Kenabian Selepas Nabi Isa AS</h3>
+      <p class="arabic">"كَانَتْ بَنُو إِسْرَائِيلَ تَسُوسُهُمُ الْأَنْبِيَاءُ كُلَّمَا هَلَكَ نَبِيٌّ خَلَفَهُ نَبِيٌّ وَإِنَّهُ لَا نَبِيَّ بَعْدِي"</p>
+      <p><strong>Hadis Rasulullah SAW:</strong> "Sesungguhnya Bani Israil dahulu dipimpin oleh para nabi. Setiap kali seorang nabi meninggal, dia akan digantikan oleh nabi yang lain. Dan sesungguhnya tidak ada nabi selepasku." (Riwayat al-Bukhari: 3455, Ibn Majah: 2338 dan Muslim: 1862)</p>
+    </div>
+  </div>
+
+</div>
+
+<footer>
+  &copy; <script>document.write(new Date().getFullYear())</script> Asas Aqidah Islam.
+</footer>
+
+<script>
+// JavaScript untuk accordion
+const accordions = document.querySelectorAll('.accordion');
+
+accordions.forEach(accordion => {
+  const header = accordion.querySelector('.accordion-header');
+  
+  header.addEventListener('click', () => {
+    // Toggle class active pada accordion yang diklik
+    accordion.classList.toggle('active');
+  });
+});
+</script>
+
+</body>
+</html>

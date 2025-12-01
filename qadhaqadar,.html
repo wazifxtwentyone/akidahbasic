@@ -1,0 +1,328 @@
+<!doctype html>
+<html lang="ms">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Konsep Qadha' & Qadar </title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Scheherazade+New:wght@700&display=swap');
+
+:root {
+  --primary:#0ea5e9;   /* biru terang */
+  --dark:#0f172a;      /* hitam kebiruan */
+  --accent:#3b82f6;
+  --bg:#020617;
+  --text:#f1f5f9;
+  --card-bg:rgba(255,255,255,0.05);
+  --radius:16px;
+  --transition: all 0.4s ease;
+}
+
+body {
+  margin:0;
+  font-family:'Inter',sans-serif;
+  background:linear-gradient(180deg,#0f172a 0%,#000 100%);
+  color:var(--text);
+  min-height:100vh
+  padding:20px;
+  overflow-x:hidden;
+}
+
+header {
+  text-align:center;
+  padding:40px 20px 20px;
+  position:relative;
+}
+
+header h1 {
+  font-size:40px;
+  color:var(--primary);
+  font-weight:700;
+  letter-spacing:1px;
+  text-shadow:0 0 20px rgba(59,130,246,0.6);
+}
+
+header p {
+  color:#cbd5e1;
+  font-size:16px;
+}
+
+/* BUTTON BACK */
+.back-btn {
+  display:inline-block;
+  margin:20px;
+  padding:8px 18px;
+  background:rgba(14,165,233,0.08);
+  border:1px solid var(--primary);
+  border-radius:12px;
+  text-decoration:none;
+  color:var(--primary);
+  font-weight:600;
+  transition:0.3s ease;
+}
+.back-btn:hover{
+  background:var(--primary);
+  color:#0f172a;
+  box-shadow:0 0 12px rgba(14,165,233,0.6);
+  transform:translateY(-3px);
+}
+
+/* accordion */
+.container {
+  max-width:900px;
+  margin:50px auto;
+}
+
+.accordion {
+  background:var(--card-bg);
+  border:1px solid rgba(59,130,246,0.3);
+  border-radius:var(--radius);
+  margin-bottom:20px;
+  overflow:hidden;
+  box-shadow:0 8px 30px rgba(14,165,233,0.1);
+  backdrop-filter:blur(8px);
+}
+
+.accordion-header {
+  cursor:pointer;
+  padding:20px 24px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  transition:var(--transition);
+  position:relative;
+}
+
+.accordion-header:hover {
+  background:rgba(14,165,233,0.08);
+}
+
+.accordion-header h2 {
+  font-size:20px;
+  margin:0;
+  color:var(--primary);
+  text-shadow:0 0 10px rgba(14,165,233,0.5);
+}
+
+.accordion-header span {
+  font-size:22px;
+  color:var(--accent);
+  transition:transform 0.4s ease;
+}
+
+.accordion-content {
+  max-height:0;
+  overflow:hidden;
+  transition:max-height 0.6s ease, opacity 0.6s ease;
+  opacity:0;
+  padding:0 24px;
+}
+
+.accordion.active .accordion-content {
+  max-height:1200px;
+  opacity:1;
+  padding:20px 24px 30px;
+}
+
+.accordion.active .accordion-header span {
+  transform:rotate(45deg);
+}
+
+p,li {
+  color:#e2e8f0;
+  line-height:1.7;
+  font-size:15px;
+}
+
+ul {padding-left:20px;}
+
+strong {color:#93c5fd;}
+
+.quranic {
+  font-family:'Scheherazade New',serif;
+  font-size:22px;
+  text-align:right;
+  color:#e0f2fe;
+  text-shadow:0 0 15px rgba(14,165,233,0.5);
+  margin-top:16px;
+}
+
+footer {
+  text-align:center;
+  margin-top:40px;
+  color:#94a3b8;
+  font-size:14px;
+  border-top:1px solid rgba(255,255,255,0.1);
+  padding-top:12px;
+}
+
+/* butang hover effect */
+.accordion-header::after {
+  content:"";
+  position:absolute;
+  inset:0;
+  opacity:0;
+  background:linear-gradient(90deg,rgba(59,130,246,0.15),transparent 80%);
+  transition:opacity 0.3s;
+}
+
+.accordion-header:hover::after {
+  opacity:1;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>Konsep Qadha' &amp; Qadar</h1>
+  <p></p>
+</header>
+
+<!-- BUTTON BACK -->
+<a href="asas_akidah.html" class="back-btn">← Kembali</a>
+
+<div class="container">
+
+  <!-- 1 -->
+  <div class="accordion">
+    <div class="accordion-header">
+      <h2>Pengenalan</h2><span>＋</span>
+    </div>
+    <div class="accordion-content">
+      <p>Qadha' dan Qadar ialah asas penting dalam akidah Islam yang menegaskan bahawa segala sesuatu telah ditetapkan oleh Allah SWT sejak azali. Kepercayaan terhadap Qadha' dan Qadar mengajar kita untuk reda, berusaha, dan yakin bahawa setiap ketentuan memiliki hikmah.</p>
+      <p><strong>Qadha'</strong> bermaksud pelaksanaan atau ketentuan Allah terhadap sesuatu perkara.<br>
+      <strong>Qadar</strong> bermaksud ukuran, kadar atau pembahagian sesuatu ketentuan.</p>
+      <ul>
+        <li><strong>Qadha’</strong> — pelaksanaan kehendak Allah.</li>
+        <li><strong>Qadar</strong> — ukuran dan kadar ketentuan.</li>
+        <li>Kedua-duanya saling berkait dalam pelaksanaan takdir Ilahi.</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- 2 -->
+  <div class="accordion">
+    <div class="accordion-header">
+      <h2>Pemahaman Terhadap Takdir: Aliran Jabariyah</h2><span>＋</span>
+    </div>
+    <div class="accordion-content">
+      <p>Aliran <strong>Jabariyah</strong> berpendapat bahawa manusia tidak mempunyai pilihan dalam perbuatannya — segala yang berlaku adalah paksaan daripada Allah SWT. Manusia menurut pandangan ini hanyalah pelaku yang dipaksa (majbur) tanpa kehendak bebas.</p>
+      <p>Fahaman ini menolak tanggungjawab manusia atas perbuatannya kerana beranggapan semua ditentukan sepenuhnya oleh qadar Allah SWT. Ia bertentangan dengan pandangan Ahli Sunnah wal Jamaah yang menegaskan bahawa manusia mempunyai ikhtiar dalam batas kehendak Allah.</p>
+    </div>
+  </div>
+
+  <!-- 3 -->
+  <div class="accordion">
+    <div class="accordion-header">
+      <h2>Dalil Qadha’ dan Qadar Secara Aqli dan Naqli</h2><span>＋</span>
+    </div>
+    <div class="accordion-content">
+      <p>Konsep Qadha’ dan Qadar dibuktikan melalui dua sumber utama:</p>
+      <ul>
+        <li><strong>Dalil Naqli</strong> — daripada al-Quran dan hadis Rasulullah SAW yang menegaskan bahawa setiap sesuatu telah ditetapkan Allah.</li>
+        <li><strong>Dalil Aqli</strong> — menggunakan akal untuk memahami keperluan adanya sistem ketentuan dan keseimbangan dalam ciptaan Allah.</li>
+      </ul>
+      <p>Melalui kedua-dua dalil ini, jelas bahawa setiap perkara berlaku dengan ilmu, kehendak dan kebijaksanaan Allah SWT.</p>
+    </div>
+  </div>
+
+  <!-- 4 -->
+  <div class="accordion">
+    <div class="accordion-header">
+      <h2>Takdir Mubram dan Takdir Mu‘allaq</h2><span>＋</span>
+    </div>
+    <div class="accordion-content">
+      <p>Terdapat dua jenis takdir yang dibahaskan oleh ulama:</p>
+      <ul>
+        <li><strong>Takdir Mubram</strong> — ketentuan yang pasti berlaku dan tidak boleh berubah sama sekali. Ia telah ditetapkan di Lauh Mahfuz, seperti ajal dan kematian.</li>
+        <li><strong>Takdir Mu‘allaq</strong> — ketentuan yang bergantung pada sebab atau usaha manusia, seperti rezeki dan umur yang boleh bertambah melalui doa, amal soleh, dan silaturahim.</li>
+      </ul>
+      <p class="quranic">لاَ يَرُدُّ الْقَدَرَ إِلَّا الدُّعَاءُ</p>
+      <p style="text-align:right;color:#cbd5e1;">“Tidak ada yang dapat menolak takdir melainkan doa.” — Hadis Nabi SAW</p>
+    </div>
+  </div>
+
+  <!-- 5 -->
+  <div class="accordion">
+    <div class="accordion-header">
+      <h2>Muktazilah / Qadariah</h2><span>＋</span>
+    </div>
+    <div class="accordion-content">
+      <p>Aliran pemikiran ini percaya bahawa manusia mempunyai <strong>kebebasan penuh</strong> dalam memilih perbuatan mereka. Mereka cenderung mengatakan bahawa Allah tidak campur tangan dalam perbuatan manusia. Pandangan mereka adalah semacam pertengahan antara Jabariah dan Qadariah, tetapi mereka lebih dekat kepada Qadariah, kerana mereka menekankan keadilan Allah.</p>
+      <p>Menurut Imam al-Shahrastani, Muktazilah juga digelar sebagai Qadariah atau 'Adliyyah (al-Shahrastani, 2006:5).</p>
+      <p><strong>Terjemahan:</strong> Qadariyyah adalah Majusi umat ini. Jika mereka sakit, janganlah kamu menjenguk mereka, dan jika mereka mati, janganlah kamu menyembahyangkan mereka.</p>
+    </div>
+  </div>
+
+  <!-- 6 -->
+  <div class="accordion">
+    <div class="accordion-header">
+      <h2>Asy‘ariah dan Maturidiah</h2><span>＋</span>
+    </div>
+    <div class="accordion-content">
+      <p>Aliran pemikiran ini diambil daripada Imam <strong>Abu al-Hasan al-Ash‘ari</strong> yang berusaha untuk menyelaraskan antara kehendak bebas manusia dan Qadar Allah. Mereka percaya bahawa Allah menciptakan segala sesuatu, termasuk perbuatan manusia, tetapi manusia mempunyai pilihan untuk melakukan perbuatan tersebut.</p>
+      <p>Termasuk perbuatan manusia, tetapi manusia mempunyai pilihan untuk melakukan perbuatan tersebut melalui konsep <strong>'al-Kasb'</strong> iaitu usaha (Imamul Muttaqin, 2015:29-31).</p>
+    </div>
+  </div>
+
+  <!-- 7 -->
+  <div class="accordion">
+    <div class="accordion-header">
+      <h2>Salafiah / Athariah</h2><span>＋</span>
+    </div>
+    <div class="accordion-content">
+      <p>Aliran pemikiran ini mengatakan bahawa ia berpegang kepada ajaran para <strong>Salafussoleh</strong> (generasi awal Islam) yang berpegang teguh kepada al-Quran dan Hadis tanpa sebarang takwil.</p>
+      <p>Aliran ini percaya bahawa Qadha’ dan Qadar adalah sepenuhnya urusan Allah yang tidak dapat difahami sepenuhnya oleh manusia. Manusia wajib beriman kepada takdir Allah, tetapi manusia tetap harus berusaha menjalani hidup dengan penuh keimanan dan tanggungjawab terhadap segala yang berlaku adalah kehendak Allah.</p>
+      <p>Dan mereka juga tidak menerima pembahagian 'Afal 'Ibad dan Af'al Allah iaitu al-Kasb (Ahmad Kosasih, 2020, 217-218).</p>
+    </div>
+  </div>
+
+  <!-- 8 -->
+  <div class="accordion">
+    <div class="accordion-header">
+      <h2>Perbahasan Af‘al al-‘Ibad dan Af‘al Allah</h2><span>＋</span>
+    </div>
+    <div class="accordion-content">
+      <p>Dalam perbahasan akidah Islam, khususnya menurut mazhab <strong>al-Ash‘ariyyah</strong>, topik <em>Af‘al al-‘Ibad</em> dan <em>Af‘al Allah</em> membincangkan hubungan antara kehendak Allah dan usaha manusia dalam setiap kejadian di alam semesta.</p>
+
+      <h3>1. Definisi Af‘al Allah</h3>
+      <p><strong>Af‘al Allah</strong> ialah segala ketetapan dan ciptaan Allah terhadap seluruh makhluk.</p>
+
+      <h3>2. Definisi Af‘al al-‘Ibad</h3>
+      <p><strong>Af‘al al-‘Ibad</strong> ialah segala usaha dan pilihan manusia yang berlaku dalam ketetapan Allah.</p>
+
+      <h3>3. Hubungan</h3>
+      <ul>
+        <li>Segala sesuatu berlaku dengan kehendak dan ilmu Allah.</li>
+        <li>Manusia tetap diberi ikhtiar dan tanggungjawab.</li>
+      </ul>
+
+      <h3>4. Rumusan</h3>
+      <p>Manusia berusaha, Allah menentukan.</p>
+
+    </div>
+  </div>
+
+</div>
+
+<footer>
+  &copy; <script>document.write(new Date().getFullYear())</script> Nota Akidah Islam — Konsep Qadha' & Qadar.
+</footer>
+
+<script>
+// JS untuk fungsi buka-tutup accordion
+const accordions = document.querySelectorAll('.accordion');
+accordions.forEach(acc => {
+  acc
+    .querySelector('.accordion-header')
+    .addEventListener('click', () => {
+      acc.classList.toggle('active');
+    });
+});
+</script>
+
+</body>
+</html>
